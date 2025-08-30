@@ -1,0 +1,9 @@
+2025-08-30 18:07:45.421479+01:00 jdbc[16]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "FORMATIONS" not found; SQL statement:
+insert into formations(id, nbr_heures, titre) values (1, 10, 'java') [42102-232]
+2025-08-30 18:07:45.433647+01:00 jdbc[16]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "FORMATIONS" not found; SQL statement:
+insert into formations(id, nbr_heures, titre) values (2, 20, 'angular') [42102-232]
+2025-08-30 18:07:45.434958+01:00 jdbc[16]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "FORMATIONS" not found; SQL statement:
+insert into formations(id, nbr_heures, titre) values (3, 30, 'html') [42102-232]
